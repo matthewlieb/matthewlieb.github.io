@@ -4,7 +4,12 @@
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Matthew Lieb - AI Engineer, Machine Learning Specialist, and Data Science Architect. Systems Engineer at Northrop Grumman with expertise in LLMs, RAG, and applied ML.">
+  <meta name="description" content="Matthew Lieb — AI Engineer and Data Scientist. Systems Engineer at Northrop Grumman, M.S. Data Science (Georgia Tech, May 2026). Building LLM and RAG applications, AI agents, and applied ML systems.">
+  <meta name="author" content="Matthew Lieb">
+  <meta property="og:title" content="Matthew Lieb | AI Engineer & Data Scientist">
+  <meta property="og:description" content="AI Engineer building LLM, RAG, and agent-based applications. Systems Engineer at Northrop Grumman. M.S. Data Science, Georgia Tech.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://matthewlieb.github.io/">
   <title>Matthew Lieb | AI Engineer & Data Scientist</title>
   
   <!-- Preconnect for performance -->
@@ -159,16 +164,60 @@
     <div class="container">
       <div class="section-header">
         <h2 class="section-title">Featured Projects</h2>
-        <p class="section-subtitle">AI/ML applications and data science projects</p>
+        <p class="section-subtitle">Recent work in applied AI, ML, and full-stack systems</p>
       </div>
       <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-image">
+            <img src="img/portfolio/stackd-thumbnail.png" alt="Stackd - Credit card rewards tracking iOS app" loading="lazy">
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Stackd</h3>
+            <p class="project-description">Native iOS app that auto-tracks credit card benefits and statement credits. Links to your bank read-only via Teller, syncs a year of transactions, and matches them against a card-benefit catalog kept current by a Claude + Firecrawl agent pipeline. Apple Sign-In, Supabase backend, RevenueCat paywall. Live in TestFlight.</p>
+            <div class="project-tech">
+              <span class="tech-tag">Swift</span>
+              <span class="tech-tag">SwiftUI</span>
+              <span class="tech-tag">Supabase</span>
+              <span class="tech-tag">Teller</span>
+              <span class="tech-tag">Claude API</span>
+              <span class="tech-tag">RevenueCat</span>
+            </div>
+            <div class="project-links">
+              <a href="https://stackdrewards.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">stackdrewards.netlify.app</a>
+              <a href="https://testflight.apple.com/join/hpSty6Fc" target="_blank" rel="noopener noreferrer" class="project-link">Join the Beta</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">
+            <img src="img/portfolio/tempotrove-thumbnail.png" alt="TempoTrove - AI music discovery chat app" loading="lazy">
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">TempoTrove</h3>
+            <p class="project-description">Conversational music discovery app. Chat with an LLM agent that can search the web for new releases, query Spotify, and act on your library — adding tracks, building playlists, and spinning up new chats per discovery thread. Tool-use over the Spotify API with explicit user approval gates.</p>
+            <div class="project-tech">
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Next.js</span>
+              <span class="tech-tag">OpenAI API</span>
+              <span class="tech-tag">Anthropic API</span>
+              <span class="tech-tag">Spotify API</span>
+              <span class="tech-tag">Tool Use</span>
+            </div>
+            <div class="project-links">
+              <a href="https://tempotrove.com" target="_blank" rel="noopener noreferrer" class="project-link">tempotrove.com</a>
+              <a href="https://github.com/matthewlieb/tempotrove" target="_blank" class="project-link">View on GitHub</a>
+            </div>
+          </div>
+        </article>
+
         <article class="project-card">
           <div class="project-image">
             <img src="img/portfolio/spotifimessage-thumbnail.png" alt="SpotifiMessage - Extract Spotify links from iMessage" loading="lazy">
           </div>
           <div class="project-content">
             <h3 class="project-title">SpotifiMessage</h3>
-            <p class="project-description">Mac app that extracts Spotify links from your iMessage chats and creates playlists in one flow. Sign in with Spotify, scan chats (or paste messages), pick tracks, and create a playlist. Built with Electron, React, Flask, and the Spotify API.</p>
+            <p class="project-description">Mac app that pulls every Spotify link out of your iMessage history and turns them into a playlist in one flow. Sign in with Spotify, scan chats (or paste messages), pick tracks, create the playlist. Electron + React front end, Flask backend.</p>
             <div class="project-tech">
               <span class="tech-tag">Electron</span>
               <span class="tech-tag">React</span>
@@ -189,12 +238,13 @@
           </div>
           <div class="project-content">
             <h3 class="project-title">PDF to Chat - RAG System</h3>
-            <p class="project-description">Advanced RAG system using LangChain, vector embeddings, and transformer models for intelligent document Q&A. Built with Streamlit, Python, and modern AI libraries.</p>
+            <p class="project-description">RAG system for chatting with PDFs. Embeds documents into a vector store, retrieves the right chunks per question, and answers grounded in the source. Streamlit front end on top of LangChain.</p>
             <div class="project-tech">
               <span class="tech-tag">Python</span>
               <span class="tech-tag">LangChain</span>
               <span class="tech-tag">RAG</span>
               <span class="tech-tag">Streamlit</span>
+              <span class="tech-tag">Vector DB</span>
             </div>
             <div class="project-links">
               <a href="https://github.com/matthewlieb/pdf-to-chat" target="_blank" class="project-link">View on GitHub</a>
@@ -208,7 +258,7 @@
           </div>
           <div class="project-content">
             <h3 class="project-title">Philly Sports News</h3>
-            <p class="project-description">Content aggregator web app for Philadelphia sports news, built with Python, HTML, and CSS, utilizing libraries like BeautifulSoup and Flask for web scraping and data presentation.</p>
+            <p class="project-description">Content aggregator for Philadelphia sports. Scrapes headlines and articles from local outlets with BeautifulSoup and serves a clean Flask front end. Live at phillysportdaily.com.</p>
             <div class="project-tech">
               <span class="tech-tag">Python</span>
               <span class="tech-tag">Flask</span>
@@ -228,7 +278,7 @@
           </div>
           <div class="project-content">
             <h3 class="project-title">Best Defensive Catcher Analysis</h3>
-            <p class="project-description">Machine learning model using scikit-learn and advanced statistical analysis to predict the best defensive catchers in MLB with 85% accuracy.</p>
+            <p class="project-description">Classification model that scores MLB catchers on defensive performance using framing, blocking, and throwing metrics. Built with scikit-learn; reaches 85% accuracy against expert rankings.</p>
             <div class="project-tech">
               <span class="tech-tag">Python</span>
               <span class="tech-tag">scikit-learn</span>
@@ -247,15 +297,14 @@
           </div>
           <div class="project-content">
             <h3 class="project-title">Explain To Me AI</h3>
-            <p class="project-description">Advanced NLP application using transformer models and natural language processing to explain complex topics and generate intelligent Q&A interactions.</p>
+            <p class="project-description">CLI tool that explains any topic and quizzes you on it, using OpenAI for explanation generation and trivia Q&A. Companion quiz game built with Python.</p>
             <div class="project-tech">
               <span class="tech-tag">Python</span>
+              <span class="tech-tag">OpenAI API</span>
               <span class="tech-tag">NLP</span>
-              <span class="tech-tag">Transformers</span>
-              <span class="tech-tag">AI</span>
             </div>
             <div class="project-links">
-              <a href="https://github.com/matthewlieb/pdf-to-chat" target="_blank" class="project-link">View on GitHub</a>
+              <a href="https://github.com/matthewlieb/explain-to-me" target="_blank" class="project-link">View on GitHub</a>
             </div>
           </div>
         </article>
@@ -266,7 +315,7 @@
           </div>
           <div class="project-content">
             <h3 class="project-title">Movie Database</h3>
-            <p class="project-description">A comprehensive CRUD movie database application developed with Python and SQLite, featuring full database operations and user interface.</p>
+            <p class="project-description">CRUD movie database with a Python + SQLite back end and a Tkinter UI for browsing, adding, and editing entries.</p>
             <div class="project-tech">
               <span class="tech-tag">Python</span>
               <span class="tech-tag">SQLite</span>
@@ -284,7 +333,7 @@
           </div>
           <div class="project-content">
             <h3 class="project-title">Delete Duplicates</h3>
-            <p class="project-description">A Python tkinter application to find and delete duplicate files in a selected directory, featuring a user-friendly GUI interface.</p>
+            <p class="project-description">Tkinter desktop app that finds and deletes duplicate files in a chosen directory by content hash, with a preview step before deletion.</p>
             <div class="project-tech">
               <span class="tech-tag">Python</span>
               <span class="tech-tag">Tkinter</span>
@@ -310,39 +359,50 @@
       </div>
       <div class="skills-grid">
         <div class="skill-category">
-          <h3 class="skill-category-title">AI & Data Science</h3>
+          <h3 class="skill-category-title">AI & Machine Learning</h3>
           <div class="skill-tags">
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">R</span>
-            <span class="skill-tag">SQL/MySQL</span>
-            <span class="skill-tag">Pandas</span>
-            <span class="skill-tag">NumPy</span>
-            <span class="skill-tag">scikit-learn</span>
-            <span class="skill-tag">TensorFlow</span>
-            <span class="skill-tag">Hugging Face</span>
-            <span class="skill-tag">Reinforcement Learning</span>
             <span class="skill-tag">LLMs</span>
             <span class="skill-tag">RAG</span>
+            <span class="skill-tag">Tool Use / Agents</span>
             <span class="skill-tag">OpenAI API</span>
-            <span class="skill-tag">FastAPI</span>
-            <span class="skill-tag">Streamlit</span>
-            <span class="skill-tag">Flask</span>
+            <span class="skill-tag">Anthropic / Claude API</span>
             <span class="skill-tag">LangChain</span>
+            <span class="skill-tag">Hugging Face</span>
+            <span class="skill-tag">scikit-learn</span>
+            <span class="skill-tag">TensorFlow</span>
+            <span class="skill-tag">Reinforcement Learning</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="skill-category-title">Languages & Frameworks</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">Swift</span>
+            <span class="skill-tag">SwiftUI</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">R</span>
+            <span class="skill-tag">Next.js</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">FastAPI</span>
+            <span class="skill-tag">Flask</span>
+            <span class="skill-tag">Streamlit</span>
+            <span class="skill-tag">Pandas</span>
+            <span class="skill-tag">NumPy</span>
           </div>
         </div>
         <div class="skill-category">
           <h3 class="skill-category-title">Infrastructure & Tools</h3>
           <div class="skill-tags">
+            <span class="skill-tag">Supabase</span>
+            <span class="skill-tag">Postgres</span>
             <span class="skill-tag">Docker</span>
             <span class="skill-tag">Heroku</span>
-            <span class="skill-tag">Postgres</span>
+            <span class="skill-tag">Netlify</span>
+            <span class="skill-tag">Git / GitHub</span>
             <span class="skill-tag">Jupyter</span>
-            <span class="skill-tag">GitHub</span>
             <span class="skill-tag">Cameo</span>
             <span class="skill-tag">DOORS</span>
-            <span class="skill-tag">Jira</span>
-            <span class="skill-tag">Confluence</span>
-            <span class="skill-tag">VSCode</span>
           </div>
         </div>
         <div class="skill-category">
