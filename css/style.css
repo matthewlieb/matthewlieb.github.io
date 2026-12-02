@@ -845,3 +845,49 @@ img {
     page-break-inside: avoid;
   }
 }
+
+/* Project cards without a screenshot: a typographic band instead */
+.project-image--label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-md);
+  background: var(--color-bg-dark);
+  text-align: center;
+}
+
+.project-image--label span {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  line-height: 1.3;
+  color: #ffffff;
+}
+
+/* Compact list under the featured grid */
+.more-projects {
+  max-width: 820px;
+  margin: 0 auto var(--spacing-lg);
+}
+
+.more-projects-title {
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-primary);
+}
+
+.more-projects ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.more-projects li {
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--color-border);
+  line-height: 1.7;
+  color: var(--color-text);
+}
+
+.more-projects a {
+  color: var(--color-accent);
+}
