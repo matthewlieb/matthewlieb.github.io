@@ -70,7 +70,7 @@
       </div>
       <div class="about-content">
         <div class="about-text">
-          <p class="lead">I lead AI and software at Subcritical Systems, a nuclear energy startup in Austin. My team of four delivered seven internal engineering tools in our first 90 days, including a knowledge platform, an agentic CAD workbench and automated simulation campaigns.</p>
+          <p class="lead">I lead AI and software at Subcritical Systems, a nuclear energy startup in Austin. My team of four delivered seven internal engineering tools in our first 90 days, including an engineering source of truth, an AI CAD copilot and automated simulation campaigns.</p>
           <p>Before that I spent three years as a systems engineer on the Sentinel ICBM program at Northrop Grumman, where I wrote requirements, maintained MBSE models and built the LLM and RAG tools that won an internal AI hackathon. Earlier I designed ship systems at Gibbs &amp; Cox and BMT.</p>
           <p>That background shapes how I build agents. Hard math goes in deterministic code, not the model. An independent checker verifies the result. A human approves anything irreversible. I measure with evals and report the negative results too.</p>
           <p>On my own time I build and ship products: an ad generation platform, CAD agents for Fusion 360 and Siemens NX, an iOS app and a few tools for people I know.</p>
@@ -114,11 +114,11 @@
             <div class="timeline-body">
               <ul>
                 <li>Lead AI and software for an accelerator-driven nuclear startup. Delivered 7 internal engineering tools in 90 days with a team of four engineers and met every milestone of the 90-day plan.</li>
-                <li>Co-architected ATLAS, the company's AI engineering knowledge platform: FastAPI, Postgres with pgvector and full-text search fused by RRF, a Deep Agents and LangGraph harness, and Claude on AWS GovCloud Bedrock.</li>
-                <li>Built CADI, an agentic CAD workbench (1,700+ tests) that turns drawings and specs into verified parametric CAD. It built 225 of 228 parts of a 259-component assembly.</li>
-                <li>Automated cavity and magnet design by wrapping CST Studio and Poisson Superfish in agent planners, MCP servers and an on-prem Slurm cluster. A 280-simulation optimization saved about two engineer-weeks.</li>
-                <li>Ran pre-registered retrieval evals (88.9% single-hop pass, 0.78 MRR) and a cost-capped GraphRAG experiment, and reported the negative result.</li>
-                <li>Led the move of company AI tooling to AWS GovCloud Bedrock for export control, and designed the MCP server and OAuth 2.1 stack that connects the company corpus to Claude Code and Claude Desktop.</li>
+                <li>Led development of ATLAS, the company's engineering source of truth used by 30 engineers: breakdown structures (PBS, WBS, OBS) linked to documents, approval routing through team leads, hybrid vector and keyword search, a 3D viewer tied to the PBS, and an MCP server for Claude Code.</li>
+                <li>Built CADI, an AI CAD copilot on the Siemens NX Open API that generates parametric models and drawings natively in NX. Engineers have used it to build hundreds of parts.</li>
+                <li>Automated SRF cavity optimization with an MCP package for CST Studio and an on-prem Slurm cluster. Parameter sweeps over hundreds of simulations improved Epk/Eacc, Hpk/Eacc, G and R/Q and saved 2+ engineer-weeks. Also automated magnet design in Poisson Superfish.</li>
+                <li>Built an internal CAD-generation benchmark modeled on public ones such as CadGenBench: 70 golden model and drawing pairs from our own templates, about 20 held out, with 3D geometry scored by metrics such as mIoU.</li>
+                <li>Stood up an AWS GovCloud Bedrock environment so engineers can use Claude under 10 CFR Part 810.</li>
               </ul>
             </div>
           </div>
